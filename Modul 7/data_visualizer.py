@@ -45,9 +45,6 @@ class DataVisualizer:
         self.update_plot()
         self.update_status("Ready - Load data or use function generator")
 
-    # ==========================================
-    # 1. SETUP UI & PLOT (Modul 7.1)
-    # ==========================================
     def setup_ui(self):
         # Frame utama
         main_frame = tk.Frame(self.root, bg="white")
@@ -119,9 +116,6 @@ class DataVisualizer:
         self.toolbar = NavigationToolbar2Tk(self.canvas, self.plot_frame)
         self.toolbar.update()
 
-    # ==========================================
-    # 2. KONTROL INTERAKTIF & FUNGSI (Modul 7.2)
-    # ==========================================
     def setup_controls(self):
         # Variabel kontrol
         self.frequency = tk.DoubleVar(value=1.0)
@@ -370,9 +364,6 @@ class DataVisualizer:
             self.update_performance_info(start_time)
             self.update_status("Plot ready")
 
-    # ==========================================
-    # 3. VISUALISASI DATA & MULTIPLE PLOTS (Modul 7.3)
-    # ==========================================
     def setup_data_controls(self):
         separator = tk.Frame(self.control_frame, height=2, bg="darkblue")
         separator.pack(fill=tk.X, pady=15)
@@ -779,9 +770,6 @@ class DataVisualizer:
 
             self.canvas.draw()
 
-    # ==========================================
-    # 4. EXPORT, INTERACTIVE & THEME (Modul 7.4)
-    # ==========================================
     def setup_export_controls(self):
         export_separator = tk.Frame(self.control_frame, height=2, bg="darkblue")
         export_separator.pack(fill=tk.X, pady=15)
@@ -1061,9 +1049,6 @@ class DataVisualizer:
         except Exception:
             return [base[i % len(base)] for i in range(n_colors)]
 
-    # ==========================================
-    # 5. STATUS BAR, MENU, SHORTCUTS & ERROR HANDLING (Modul 7.4 - 7.5)
-    # ==========================================
     def setup_status_bar(self):
         self.status_bar = tk.Frame(self.root, bg="gray", height=30)
         self.status_bar.pack(side=tk.BOTTOM, fill=tk.X)
